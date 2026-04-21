@@ -1,0 +1,371 @@
+:root {
+  --green: #00bf5f;
+  --ink: #090909;
+  --paper: #f7f7f2;
+  --yellow: #ffe16a;
+  --blue: #1f7ad8;
+  --mint: #c9ffd7;
+  --shadow: 0 18px 55px rgba(0, 0, 0, 0.16);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: Inter, Arial, sans-serif;
+}
+
+.topbar {
+  min-height: 154px;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: var(--green);
+  border-bottom: 4px solid var(--ink);
+}
+
+.brand {
+  color: var(--ink);
+  font-family: Chewy, cursive;
+  font-size: clamp(3.2rem, 8vw, 6.4rem);
+  line-height: 0.9;
+  text-align: center;
+  text-decoration: none;
+}
+
+.page-shell {
+  min-height: calc(100vh - 154px);
+  display: grid;
+  grid-template-columns: minmax(128px, 13.5vw) minmax(0, 1fr) minmax(128px, 13.5vw);
+}
+
+.ad-rail {
+  display: grid;
+  align-content: center;
+  gap: 24px;
+  padding: 24px 18px;
+  background: var(--paper);
+}
+
+.ad-card {
+  min-height: 178px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px;
+  border: 3px solid var(--ink);
+  border-radius: 8px;
+  box-shadow: 7px 7px 0 var(--ink);
+}
+
+.ad-card span {
+  width: max-content;
+  padding: 4px 8px;
+  color: white;
+  background: var(--ink);
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 0;
+}
+
+.ad-card strong {
+  font-size: 1.35rem;
+  line-height: 1.05;
+}
+
+.ad-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+.ad-green {
+  background: #86f083;
+}
+
+.ad-gold {
+  background: #ffd966;
+}
+
+.ad-dark {
+  color: white;
+  background: #101010;
+}
+
+.ad-dark span {
+  color: var(--ink);
+  background: white;
+}
+
+.ad-blue {
+  color: white;
+  background: var(--blue);
+}
+
+.product-area {
+  display: grid;
+  grid-template-columns: minmax(270px, 0.8fr) minmax(280px, 0.72fr);
+  align-items: center;
+  justify-content: center;
+  gap: clamp(32px, 5vw, 70px);
+  padding: clamp(36px, 6vw, 64px);
+  background: var(--paper);
+}
+
+.product-copy {
+  max-width: 440px;
+}
+
+.eyebrow {
+  margin: 0 0 14px;
+  color: #008f48;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0;
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-family: Chewy, cursive;
+  letter-spacing: 0;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 3.2vw, 3.55rem);
+  line-height: 1.12;
+}
+
+.price {
+  margin: 28px 0 28px;
+  color: var(--green);
+  font-family: Chewy, cursive;
+  font-size: clamp(2.2rem, 3.5vw, 3.9rem);
+  text-align: center;
+}
+
+.buy-button,
+.payment-form button {
+  width: min(100%, 360px);
+  min-height: 82px;
+  display: inline-grid;
+  place-items: center;
+  color: white;
+  background: var(--yellow);
+  border: 4px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 0 8px 0 var(--ink);
+  font-family: Chewy, cursive;
+  font-size: 2.2rem;
+  letter-spacing: 0;
+  text-decoration: none;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 160ms ease, box-shadow 160ms ease, filter 160ms ease;
+}
+
+.buy-button:hover,
+.payment-form button:hover {
+  filter: saturate(1.1);
+  transform: translateY(-3px);
+  box-shadow: 0 11px 0 var(--ink);
+}
+
+.buy-button:active,
+.payment-form button:active {
+  transform: translateY(4px);
+  box-shadow: 0 4px 0 var(--ink);
+}
+
+.product-frame {
+  width: min(100%, 390px);
+  margin: 0;
+  padding: 12px;
+  background: white;
+  border: 4px solid var(--ink);
+  box-shadow: var(--shadow);
+}
+
+.product-frame img {
+  width: 100%;
+  aspect-ratio: 1 / 1.35;
+  display: block;
+  object-fit: cover;
+  object-position: 68% 58%;
+  background: white;
+}
+
+.product-frame figcaption {
+  margin-top: 10px;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.payment-section {
+  padding: clamp(44px, 7vw, 82px) clamp(18px, 5vw, 72px);
+  background: #111;
+}
+
+.payment-panel {
+  max-width: 1040px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1fr;
+  gap: 34px;
+  padding: clamp(24px, 4vw, 42px);
+  color: var(--ink);
+  background: white;
+  border: 4px solid var(--green);
+  border-radius: 8px;
+}
+
+.payment-summary h2 {
+  font-size: clamp(2.4rem, 5vw, 4.8rem);
+}
+
+.summary-text {
+  margin: 12px 0 26px;
+  font-weight: 800;
+}
+
+dl {
+  margin: 0;
+  display: grid;
+  gap: 14px;
+}
+
+dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #dedede;
+}
+
+dt,
+dd {
+  margin: 0;
+  font-weight: 900;
+}
+
+.total {
+  color: #008f48;
+  font-size: 1.35rem;
+  border-bottom: 0;
+}
+
+.payment-form {
+  display: grid;
+  gap: 18px;
+}
+
+.payment-form label {
+  display: grid;
+  gap: 8px;
+  font-size: 0.88rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.payment-form input {
+  width: 100%;
+  min-height: 56px;
+  padding: 0 16px;
+  border: 3px solid var(--ink);
+  border-radius: 8px;
+  background: #fbfbfb;
+  font: inherit;
+  font-size: 1rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.payment-form button {
+  width: 100%;
+  min-height: 68px;
+  margin-top: 4px;
+  color: var(--ink);
+  font-size: 1.7rem;
+}
+
+.payment-message {
+  min-height: 24px;
+  margin: 0;
+  color: #008f48;
+  font-weight: 900;
+}
+
+@media (max-width: 920px) {
+  .page-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .ad-rail {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 18px;
+  }
+
+  .ad-rail-left {
+    order: 2;
+  }
+
+  .ad-rail-right {
+    order: 3;
+  }
+
+  .product-area {
+    order: 1;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .payment-panel {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 580px) {
+  .topbar {
+    min-height: 118px;
+  }
+
+  .page-shell {
+    min-height: auto;
+  }
+
+  .ad-rail {
+    grid-template-columns: 1fr;
+  }
+
+  .ad-card {
+    min-height: 132px;
+  }
+
+  .product-area {
+    padding: 32px 18px;
+  }
+
+  .buy-button {
+    min-height: 70px;
+    font-size: 1.8rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}

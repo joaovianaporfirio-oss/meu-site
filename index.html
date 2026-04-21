@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>União bob goods</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chewy&family=Inter:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#produto" aria-label="União bob goods">União bob goods</a>
+    </header>
+
+    <main class="page-shell" id="produto">
+      <aside class="ad-rail ad-rail-left" aria-label="Propagandas da esquerda">
+        <article class="ad-card ad-green">
+          <span>PROPAGANDA</span>
+          <strong>Bob Goods VIP</strong>
+          <p>Itens fofos, raros e com entrega especial.</p>
+        </article>
+        <article class="ad-card ad-gold">
+          <span>OFERTA</span>
+          <strong>Frete premium</strong>
+          <p>Receba seu exemplar com embalagem reforçada.</p>
+        </article>
+      </aside>
+
+      <section class="product-area" aria-labelledby="product-title">
+        <div class="product-copy">
+          <p class="eyebrow">Colecionavel importado</p>
+          <h1 id="product-title">Um exemplar de labubu de alto nivel a nossa esquerda, custando a bagatela de:</h1>
+          <p class="price">R$ 4000,00</p>
+          <a class="buy-button" href="#pagamento" id="buyButton">Comprar</a>
+        </div>
+
+        <figure class="product-frame">
+          <img src="https://geo-media.beatsource.com/image_size/500x500/6/d/1/6d17e0a2-49cf-4868-82de-caa83dde09b8.jpg" alt="Mulher sorrindo segurando um item colecionavel Bob Goods" />
+          <figcaption>Modelo apresentando o colecionavel Bob Goods.</figcaption>
+        </figure>
+      </section>
+
+      <aside class="ad-rail ad-rail-right" aria-label="Propagandas da direita">
+        <article class="ad-card ad-dark">
+          <span>PUBLICIDADE</span>
+          <strong>Seguro colecao</strong>
+          <p>Proteja seus itens raros contra danos e extravio.</p>
+        </article>
+        <article class="ad-card ad-blue">
+          <span>NOVIDADE</span>
+          <strong>Vitrine Pop Mart</strong>
+          <p>Conheca acessorios para expor sua compra.</p>
+        </article>
+      </aside>
+    </main>
+
+    <section class="payment-section" id="pagamento" aria-labelledby="payment-title">
+      <div class="payment-panel">
+        <div class="payment-summary">
+          <p class="eyebrow">Pagamento seguro</p>
+          <h2 id="payment-title">Finalizar compra</h2>
+          <p class="summary-text">Labubu exemplar alto nivel</p>
+          <dl>
+            <div>
+              <dt>Produto</dt>
+              <dd>R$ 4000,00</dd>
+            </div>
+            <div>
+              <dt>Frete</dt>
+              <dd>Gratis</dd>
+            </div>
+            <div class="total">
+              <dt>Total</dt>
+              <dd>R$ 4000,00</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="payment-form" id="paymentForm">
+          <label>
+            Nome no cartao
+            <input type="text" name="name" autocomplete="cc-name" placeholder="Seu nome" required />
+          </label>
+          <label>
+            Numero do cartao
+            <input
+              type="text"
+              name="card"
+              inputmode="numeric"
+              autocomplete="cc-number"
+              maxlength="19"
+              placeholder="0000 0000 0000 0000"
+              required
+            />
+          </label>
+          <div class="form-row">
+            <label>
+              Validade
+              <input type="text" name="expiry" inputmode="numeric" maxlength="5" placeholder="MM/AA" required />
+            </label>
+            <label>
+              CVV
+              <input type="text" name="cvv" inputmode="numeric" maxlength="4" placeholder="123" required />
+            </label>
+          </div>
+          <button type="submit">Pagar R$ 4000,00</button>
+          <p class="payment-message" id="paymentMessage" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <script src="app.js"></script>
+  </body>
+</html>
